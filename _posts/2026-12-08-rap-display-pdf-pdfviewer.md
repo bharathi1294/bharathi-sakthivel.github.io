@@ -236,7 +236,6 @@ sap.ui.define([
 
 ![PDF Viewer Popup](/assets/images/PopupPdfViewer.png)
 
-
 📖 **References:**
 - [Functions in ABAP RAP](https://help.sap.com/docs/abap-cloud/abap-rap/functions)
 - [Maintaining Extension-Based Elements - SAP Help](https://help.sap.com/docs/bas/developing-sap-fiori-app-in-sap-business-application-studio/maintaining-extension-based-elements#loio76374b198e514b39a96176094bb8aa1b)
