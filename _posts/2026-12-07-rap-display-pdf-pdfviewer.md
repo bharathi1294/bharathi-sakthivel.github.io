@@ -1,6 +1,6 @@
 ---
 title: "ABAP RAP - Display PDF Using PDFViewer in Fiori Elements"
-date: 2026-12-08 08:00:00 +0530
+date: 2026-12-07 08:00:00 +0530
 categories: [ABAP RAP]
 tags: [rap, abap, fiori-elements, ui5, pdfviewer]
 description: "Learn how to retrieve PDF content using a RAP function and display it directly in a Fiori Elements application using SAPUI5 PDFViewer."
